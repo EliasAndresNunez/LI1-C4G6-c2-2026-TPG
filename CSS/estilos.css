@@ -207,7 +207,6 @@ section.costumbres_y_datos {
 /*seccion y cards del barrio*/
 .card.barrios-card {
   flex: 1 1 100%;
-  width: 100%;
   max-width: none;
   align-items: stretch;
   display: flex;
